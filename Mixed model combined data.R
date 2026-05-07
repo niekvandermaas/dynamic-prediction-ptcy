@@ -30,9 +30,6 @@ dat_long_com <- read.csv("~/r_projects/Data for NTproBNP/Datasets/df_ptcy.csv") 
 #drop levels of EBMT score
 dat_long_com$ebmt <- droplevels(dat_long_com$ebmt)
 
-#6948695: MUD donor
-dat_long_com$type[dat_long_com$patientnr == "6948695"] <- "unrelated"
-
 #rearrange patients
 dat_long_com <- dat_long_com %>%
   group_by(patientnr) %>%
